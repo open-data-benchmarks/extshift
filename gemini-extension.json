@@ -1,0 +1,15 @@
+{
+  "name": "extshift",
+  "version": "0.1.0",
+  "description": "100% free, zero-key offline scanner & schema migrator for deprecated Firecrawl /v1/extract (HTTP 410) calls with CLI, flat MCP & 5 Skills.",
+  "contextFileName": "skills/extshift/SKILL.md",
+  "mcpServers": {
+    "extshift": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/bin/cli.mjs",
+        "mcp"
+      ]
+    }
+  }
+}

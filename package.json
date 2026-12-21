@@ -1,0 +1,47 @@
+{
+  "name": "extshift",
+  "mcpName": "io.github.open-data-benchmarks/extshift",
+  "version": "0.1.0",
+  "description": "100% free, zero-key offline scanner & schema migrator for deprecated Firecrawl /v1/extract (HTTP 410) calls with CLI, flat MCP & 5 Skills.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Open Data Benchmarks <maintainers@open-data-benchmarks.org>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/open-data-benchmarks/extshift"
+  },
+  "homepage": "https://everyinfra.com/app?ref=d2-mag-extshift-b2",
+  "bin": {
+    "extshift": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    "assets",
+    "README.md",
+    "README.*.md",
+    "LICENSE",
+    "glama.json",
+    "server.json",
+    "gemini-extension.json"
+  ],
+  "scripts": {
+    "test": "node --test tests/test_node.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "firecrawl",
+    "firecrawl-extract",
+    "http-410",
+    "web-extraction",
+    "mcp",
+    "mcp-server",
+    "claude-code",
+    "cursor",
+    "agent-skill",
+    "cli"
+  ]
+}

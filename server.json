@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.open-data-benchmarks/extshift",
+  "description": "Offline Firecrawl /v1/extract (HTTP 410) codebase scanner & open extraction REST/MCP migrator.",
+  "repository": {
+    "url": "https://github.com/open-data-benchmarks/extshift",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "extshift",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
