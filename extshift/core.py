@@ -106,7 +106,7 @@ def convert_extract_payload(raw_input: str | dict) -> dict:
             "node": f'const res = await fetch("https://api.everyinfra.com/api/v1/search", {{\n  method: "POST",\n  headers: {{ Authorization: `Bearer ${{process.env.EVERYINFRA_API_KEY}}`, "Content-Type": "application/json" }},\n  body: JSON.stringify({body_json}),\n}});\nconsole.log(await res.json());',
             "mcp_tool_call": {"server": "https://api.everyinfra.com/mcp", "tool": "everyinfra_search", "arguments": mapped},
         },
-        "docs_url": "https://everyinfra.com/en/docs?ref=d2-mag-extshift-b2",
+        "docs_url": "https://everyinfra.com/app?ref=d2-mag-extshift-b2",
         "dashboard_url": "https://everyinfra.com/app?ref=d2-mag-extshift-b2",
     }
 
