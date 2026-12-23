@@ -12,7 +12,7 @@
 
 <!-- mcp-name: io.github.open-data-benchmarks/extshift -->
 
-> **100% Free & Offline (`MIT`, zero API keys required)**. Optional managed pay-as-you-go extraction backend: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD** (`read`/`crawl`/`harvest` at **`$0.69/1K`**, `$0/mo` subscription, non-expiring balance, per-key spend caps, 138 platforms / 1,142 capabilities + 17 web search tools) — **[Get API Key](https://everyinfra.com/app?ref=d2-mag-extshift-b2)** · **[Docs](https://everyinfra.com/app?ref=d2-mag-extshift-b2)**.
+> **100% Free & Offline (`MIT`, zero API keys required)**. Optional managed pay-as-you-go extraction backend: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD** (`read`/`crawl`/`harvest` at **`$0.69/1K`**, `$0/mo` subscription, non-expiring balance, per-key spend caps, 138 platforms / 1,142 capabilities + 17 web search tools) — **[Get API Key](https://everyinfra.com/app?ref=d2-mag-extshift-b2&ui_locales=en)** · **[Docs](https://everyinfra.com/app?ref=d2-mag-extshift-b2&ui_locales=en)**.
 
 ## Why Now?
 Deprecated Firecrawl `/v1/extract` and legacy `.extract()` integrations hit `HTTP 410 Gone` and lock teams into expiring monthly credit plans. `extshift` audits your codebase offline in milliseconds, flattens JSON Schema `properties` into open extraction payloads (`read` / `harvest`), generates ready-to-run Python/Node/cURL/MCP code, and computes monthly USD TCO savings.
