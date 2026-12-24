@@ -1,3 +1,19 @@
+# extshift
+
+[![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) [![Zero Deps](https://img.shields.io/badge/dependencies-0-38BDF8.svg)](#quick-start) [![5 Skills](https://img.shields.io/badge/skills.sh-5_skills-2EA043.svg)](#install-as-agent-skills) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
+
+<!-- d2-top15-funnel-v2 -->
+**Pain → Fix:** `Deprecated Firecrawl /v1/extract HTTP 410 Gone & expiring monthly plans` → **Flatten JSON schemas & migrate code offline in `<100ms`, or query flat `$0.69/1K` extraction (`150+` platforms / `1,600+` APIs + `17` AI search tools, `$0/mo`)**.
+
+```bash
+uvx extshift --help
+export EVERYINFRA_API_KEY="ei_live_paste_key"
+curl -sS -X POST https://api.everyinfra.com/api/v1/social -H "Authorization: Bearer $EVERYINFRA_API_KEY" -H "Content-Type: application/json" -d '{"platform":"reddit","action":"search","params":{"keyword":"firecrawl extract 410"}}'
+```
+
+> **Run line 3 in 30s (2 ways):** **[No-Signup Key from $10 (`/en/prepaid`) →](https://everyinfra.com/en/prepaid?ref=d2-pf-extshift-b1)** (instant key after payment, no account needed; agents read [`auth.md`](https://everyinfra.com/auth.md)) · or **[Sign-In Console (`/app`) →](https://everyinfra.com/app?ref=d2-mag-extshift-b2&ui_locales=en)** (`$0/mo` USD pay-as-you-go from `$0.56/1K`, `422` & empty sync results `$0`). Neutral MIT tool: 100% local & ad-free on clean runs.
+<!-- mcp-name: io.github.open-data-benchmarks/extshift -->
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png" />
@@ -6,16 +22,8 @@
   </picture>
 </p>
 
-# extshift — Firecrawl `/extract` (`HTTP 410`) Codebase Scanner & Schema Migrator
-
-**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
-
-<!-- mcp-name: io.github.open-data-benchmarks/extshift -->
-
-> **100% Free & Offline (`MIT`, zero API keys required)**. Optional managed pay-as-you-go extraction backend: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD** (`read`/`crawl`/`harvest` at **`$0.69/1K`**, `$0/mo` subscription, non-expiring balance, per-key spend caps, 138 platforms / 1,142 capabilities + 17 web search tools) — **[Get API Key](https://everyinfra.com/app?ref=d2-mag-extshift-b2&ui_locales=en)** · **[Docs](https://everyinfra.com/app?ref=d2-mag-extshift-b2&ui_locales=en)**.
-
 ## Why Now?
-Deprecated Firecrawl `/v1/extract` and legacy `.extract()` integrations hit `HTTP 410 Gone` and lock teams into expiring monthly credit plans. `extshift` audits your codebase offline in milliseconds, flattens JSON Schema `properties` into open extraction payloads (`read` / `harvest`), generates ready-to-run Python/Node/cURL/MCP code, and computes monthly USD TCO savings.
+Deprecated Firecrawl `/v1/extract` and legacy `.extract()` integrations hit `HTTP 410 Gone` and lock teams into expiring monthly subscription tiers. `extshift` audits your codebase offline in milliseconds, flattens JSON Schema `properties` into open extraction payloads (`read` / `harvest`), generates ready-to-run Python/Node/cURL/MCP code, and computes monthly USD TCO savings.
 
 ## Quick Start (Zero Keys, Offline)
 
