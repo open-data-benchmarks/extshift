@@ -3,7 +3,7 @@
 [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) [![Zero Deps](https://img.shields.io/badge/dependencies-0-38BDF8.svg)](#quick-start) [![5 Skills](https://img.shields.io/badge/skills.sh-5_skills-2EA043.svg)](#install-as-agent-skills) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 <!-- d2-top15-funnel-v2 -->
-**Pain → Fix:** `Deprecated Firecrawl /v1/extract HTTP 410 Gone & expiring monthly plans` → **Flatten JSON schemas & migrate code offline in `<100ms`, or query flat `$0.69/1K` extraction (`150+` platforms / `1,600+` APIs + `17` AI search tools, `$0/mo`)**.
+**Pain → Fix:** `Deprecated Firecrawl /v1/extract HTTP 410 Gone & expiring monthly plans` → **Flatten JSON schemas & migrate code offline in `<100ms`, or query flat `$0.69/1K` extraction (`176` platforms / `1,785` capabilities + `17` AI search tools, `$0/mo`)**.
 
 ```bash
 uvx extshift --help
