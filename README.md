@@ -3,7 +3,7 @@
 [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) [![Zero Deps](https://img.shields.io/badge/dependencies-0-38BDF8.svg)](#quick-start) [![5 Skills](https://img.shields.io/badge/skills.sh-5_skills-2EA043.svg)](#install-as-agent-skills) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 <!-- d2-top15-funnel-v2 -->
-**Pain → Fix:** `Deprecated Firecrawl /v1/extract HTTP 410 Gone & expiring monthly plans` → **Flatten JSON schemas & migrate code offline in `<100ms`, or query flat `$0.69/1K` extraction (`176` platforms / `1,785` capabilities + `17` AI search tools, `$0/mo`)**.
+**Pain → Fix:** `Deprecated Firecrawl /v1/extract HTTP 410 Gone & expiring monthly plans` → **Flatten JSON schemas & migrate code offline in `<100ms`, or query flat `$0.69/1K` extraction (`176` platforms / `1,818` capabilities + `17` AI search tools, `$0/mo`)**.
 
 ```bash
 uvx extshift --help
@@ -11,7 +11,7 @@ export EVERYINFRA_API_KEY="ei_live_paste_key"
 curl -sS -X POST https://api.everyinfra.com/api/v1/social -H "Authorization: Bearer $EVERYINFRA_API_KEY" -H "Content-Type: application/json" -d '{"platform":"reddit","action":"search","params":{"keyword":"firecrawl extract 410"}}'
 ```
 
-> **Run line 3 in 30s (2 ways):** **[No-Signup Key from $10 (`/en/prepaid`) →](https://everyinfra.com/en/prepaid?ref=d2-pf-extshift-b1)** (instant key after payment, no account needed; agents read [`auth.md`](https://everyinfra.com/auth.md)) · or **[Sign-In Console (`/app`) →](https://everyinfra.com/app?ref=d2-mag-extshift-b2&ui_locales=en)** (`$0/mo` USD pay-as-you-go from `$0.56/1K`, Failed sync calls aren't charged). Neutral MIT tool: 100% local & ad-free on clean runs.
+> **Run line 3 in 30s (2 ways):** **[No-Signup Key from $10 (`/en/prepaid`) →](https://everyinfra.com/en/prepaid?ref=d2-pf-extshift-b1)** (instant key after payment, no account needed; agents read [`auth.md`](https://everyinfra.com/auth.md)) · or **[Sign-In Console (`/app`) →](https://everyinfra.com/app?ref=d2-mag-extshift-b2&ui_locales=en)** (`$0/mo` USD pay-as-you-go from `$0.56/1K`, Failed synchronous calls are not charged). Neutral MIT tool: 100% local & ad-free on clean runs.
 <!-- mcp-name: io.github.open-data-benchmarks/extshift -->
 
 <p align="center">
