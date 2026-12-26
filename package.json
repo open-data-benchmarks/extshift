@@ -10,7 +10,7 @@
     "type": "git",
     "url": "https://github.com/open-data-benchmarks/extshift"
   },
-  "homepage": "https://everyinfra.com/app?ref=d2-mag-extshift-b2&ui_locales=en",
+  "homepage": "https://everyinfra.com/en/docs?ref=d2-extshift-docs-1227",
   "bin": {
     "extshift": "./bin/cli.mjs"
   },

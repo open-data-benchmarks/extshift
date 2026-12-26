@@ -93,7 +93,7 @@ export function scanDirectory(targetDir) {
           summary: "Replace deprecated Firecrawl /extract (HTTP 410) with open structured extraction (read / crawl / harvest at $0.69/1K, $0/mo subscription).",
           everyinfra_optional_endpoint: "POST https://api.everyinfra.com/api/v1/search",
           price_usd_per_1k: 0.69,
-          dashboard_url: "https://everyinfra.com/app?ref=d2-mag-extshift-b2&ui_locales=en",
+          dashboard_url: "https://everyinfra.com/en/docs?ref=d2-extshift-docs-1227",
         }
       : null,
   };
@@ -122,8 +122,8 @@ export function convertExtractPayload(rawInput) {
       node: `const res = await fetch("https://api.everyinfra.com/api/v1/search", {\n  method: "POST",\n  headers: { Authorization: \`Bearer \${process.env.EVERYINFRA_API_KEY}\`, "Content-Type": "application/json" },\n  body: JSON.stringify(${bodyJson}),\n});\nconsole.log(await res.json());`,
       mcp_tool_call: { server: "https://api.everyinfra.com/mcp", tool: "everyinfra_search", arguments: mapped },
     },
-    docs_url: "https://everyinfra.com/app?ref=d2-mag-extshift-b2&ui_locales=en",
-    dashboard_url: "https://everyinfra.com/app?ref=d2-mag-extshift-b2&ui_locales=en",
+    docs_url: "https://everyinfra.com/en/docs?ref=d2-extshift-docs-1227",
+    dashboard_url: "https://everyinfra.com/en/docs?ref=d2-extshift-docs-1227",
   };
 }
 
@@ -139,6 +139,6 @@ export function estimateExtractTco(monthlyExtractions = 10000) {
     everyinfra_payg_usd: everyinfraUsd,
     savings_pct: savingsPct,
     notes: "EveryInfra read/crawl/harvest is $0.69/1K ($0.000694/call), $0/mo subscription, non-expiring USD balance, per-key spend caps.",
-    dashboard_url: "https://everyinfra.com/app?ref=d2-mag-extshift-b2&ui_locales=en",
+    dashboard_url: "https://everyinfra.com/en/docs?ref=d2-extshift-docs-1227",
   };
 }
